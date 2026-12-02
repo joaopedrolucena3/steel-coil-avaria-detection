@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local cargo records, model checkpoints and individual prediction exports
+/data/
+/artifacts/
+/.keras/
+
+# The presentation recording is submitted separately from the code.
+/output/video/
+
+# macOS and Jupyter working files
+.DS_Store
+.ipynb_checkpoints/

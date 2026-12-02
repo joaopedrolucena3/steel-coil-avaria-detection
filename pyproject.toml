@@ -1,0 +1,23 @@
+[project]
+name = "ml-project-3"
+version = "0.1.0"
+description = "Shipment-held-out classification of documented steel coil damage from routine loading photos."
+readme = "README.md"
+authors = [
+    { name = "joaopedrolucena3" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7,<8",
+    "matplotlib>=3.10,<4",
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "tensorflow==2.22.0",
+]
+
+[project.scripts]
+ml-project-3 = "ml_project_3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
